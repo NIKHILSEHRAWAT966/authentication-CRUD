@@ -14,7 +14,7 @@ app.use(cors({
 }))
 app.use(express.json())
 app.use(logging)
-app.use("/api/v1/users", userRouter) //http://localhost:5000//api/v1/users
+app.use("/api/v1/users", userRouter) 
 app.use("/api/v1/products", productrouter)
 app.get("/", (req,res)=>res.send("running server"))
 
